@@ -1,8 +1,0 @@
-
-# DO NOT REMOVE THIS LINE AND THE LINES BELOW PWPROTECTID:nNipOye5ts
-AuthType Basic
-AuthName "Restricted Access"
-AuthUserFile /home/u740585489/domains/elian-talin.fr/public_html/pdf/.htpasswd
-Require valid-user
-# DO NOT REMOVE THIS LINE AND THE LINES ABOVE nNipOye5ts:PWPROTECTID
-
